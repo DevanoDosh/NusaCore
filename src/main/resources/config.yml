@@ -1,0 +1,61 @@
+# ==========================================
+#  NusaCore - konfigurasi utama
+# ==========================================
+
+prefix: "&b&lNusa &8» &7"
+
+lobby:
+  world: world            # nama world lobby
+  give-compass: true      # beri kompas pemilih mode saat masuk lobby
+
+ranks:
+  member:
+    prefix: "&7"
+  vip:
+    prefix: "&a[VIP] &f"
+  legend:
+    prefix: "&6[LEGEND] &e"
+
+# World tempat /fly boleh dipakai (VIP & LEGEND)
+fly-worlds:
+  - world
+  - skyblock
+  - acidisland
+
+islands:
+  skyblock-world: skyblock
+  acid-world: acidisland
+  spacing: 300            # jarak antar pulau (blok)
+  island-y: 70
+  acid-damage: 2.0        # damage per detik di air asam (1.0 = setengah hati)
+  acid-sea-level: 40
+
+skywars:
+  countdown: 15
+  chest-loot:            # MATERIAL:jumlah_min-jumlah_max:bobot
+    - "STONE_SWORD:1-1:10"
+    - "IRON_SWORD:1-1:4"
+    - "DIAMOND_SWORD:1-1:1"
+    - "BOW:1-1:4"
+    - "ARROW:4-12:8"
+    - "IRON_HELMET:1-1:4"
+    - "IRON_CHESTPLATE:1-1:3"
+    - "IRON_LEGGINGS:1-1:3"
+    - "IRON_BOOTS:1-1:4"
+    - "DIAMOND_CHESTPLATE:1-1:1"
+    - "COBBLESTONE:16-32:10"
+    - "OAK_PLANKS:16-32:8"
+    - "GOLDEN_APPLE:1-2:3"
+    - "COOKED_BEEF:3-8:8"
+    - "ENDER_PEARL:1-1:2"
+    - "WATER_BUCKET:1-1:3"
+    - "LAVA_BUCKET:1-1:2"
+    - "SNOWBALL:4-16:5"
+
+bedwars:
+  countdown: 20
+  respawn-seconds: 5
+  iron-interval: 1        # detik
+  gold-interval: 8
+  diamond-interval: 30
+  emerald-interval: 60

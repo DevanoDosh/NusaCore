@@ -1,0 +1,38 @@
+name: NusaCore
+version: ${project.version}
+main: id.devano.nusacore.NusaCore
+api-version: '1.21'
+author: Devano
+description: Rank, Lobby, SkyBlock/AcidIsland, SkyWars, BedWars dalam satu plugin
+
+commands:
+  rank:
+    description: Atur rank pemain
+    usage: /rank <set|info> <pemain> [member|vip|legend]
+  fly:
+    description: Toggle terbang (VIP/LEGEND)
+  feed:
+    description: Isi lapar (LEGEND)
+  lobby:
+    description: Kembali ke lobby
+    aliases: [hub, spawn]
+  setlobby:
+    description: Set titik spawn lobby
+    permission: nusacore.admin
+  is:
+    description: Perintah pulau SkyBlock/AcidIsland
+    usage: /is <create|home|sethome|reset> [acid]
+    aliases: [island]
+  sw:
+    description: SkyWars
+    usage: /sw <join|leave|create|addspawn|setwait|setmin|list>
+    aliases: [skywars]
+  bw:
+    description: BedWars
+    usage: /bw <join|leave|create|setspawn|setbed|setgen|adddiamond|addemerald|addshop|setwait|setmin|list>
+    aliases: [bedwars]
+
+permissions:
+  nusacore.admin:
+    description: Akses semua perintah admin
+    default: op
